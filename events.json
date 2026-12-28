@@ -1,0 +1,465 @@
+{
+ "updated": "2026-12-27",
+ "events": [
+  {
+   "id": "wef27",
+   "start": "2027-01-18",
+   "end": "2027-01-22",
+   "prec": "day",
+   "title": [
+    "Всемирный экономический форум",
+    "World Economic Forum Annual Meeting"
+   ],
+   "place": [
+    "Давос-Клостерс, Швейцария",
+    "Davos-Klosters, Switzerland"
+   ],
+   "desc": [
+    "Ежегодная встреча политиков, бизнеса и экспертов о мировой экономике и технологиях.",
+    "Annual meeting of political, business and expert leaders on the world economy and technology."
+   ],
+   "url": "https://events.weforum.org/en/events/world-economic-forum-annual-meeting-2027/home",
+   "official": true
+  },
+  {
+   "id": "au40",
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "prec": "day",
+   "title": [
+    "40-я сессия Ассамблеи Африканского союза",
+    "40th Ordinary Session of the AU Assembly"
+   ],
+   "place": [
+    "Штаб-квартира АС, Аддис-Абеба, Эфиопия",
+    "AU headquarters, Addis Ababa, Ethiopia"
+   ],
+   "desc": [
+    "Саммит глав государств и правительств: повестка континента, безопасность, интеграция.",
+    "Summit of heads of state and government on the continent’s agenda, security and integration."
+   ],
+   "url": "https://au.int/en/summit/40",
+   "official": true
+  },
+  {
+   "id": "msc27",
+   "start": "2027-02-12",
+   "end": "2027-02-14",
+   "prec": "day",
+   "title": [
+    "Мюнхенская конференция по безопасности",
+    "Munich Security Conference"
+   ],
+   "place": [
+    "Отель Bayerischer Hof, Мюнхен, Германия",
+    "Hotel Bayerischer Hof, Munich, Germany"
+   ],
+   "desc": [
+    "Один из главных форумов по международной безопасности и обороне.",
+    "A leading forum on international security and defence."
+   ],
+   "url": "https://securityconference.org/",
+   "official": true
+  },
+  {
+   "id": "csw71",
+   "start": "2027-03-08",
+   "end": "2027-03-19",
+   "prec": "day",
+   "title": [
+    "71-я сессия Комиссии ООН по положению женщин",
+    "CSW71: Commission on the Status of Women"
+   ],
+   "place": [
+    "Штаб-квартира ООН, Нью-Йорк, США",
+    "UN Headquarters, New York, USA"
+   ],
+   "desc": [
+    "Главная площадка ООН по вопросам гендерного равенства и прав женщин.",
+    "The main UN body on gender equality and women’s rights."
+   ],
+   "url": "https://www.unwomen.org/en/how-we-work/commission-on-the-status-of-women/csw71-2027",
+   "official": true
+  },
+  {
+   "id": "raisina27",
+   "start": "2027-03-18",
+   "end": "2027-03-20",
+   "prec": "day",
+   "title": [
+    "Диалог Райсина",
+    "Raisina Dialogue"
+   ],
+   "place": [
+    "Нью-Дели, Индия",
+    "New Delhi, India"
+   ],
+   "desc": [
+    "Конференция Индии по геополитике и геоэкономике.",
+    "India’s conference on geopolitics and geoeconomics."
+   ],
+   "url": "https://raisinadialogue.org/raisina-2027/",
+   "official": true
+  },
+  {
+   "id": "boao27",
+   "start": "2027-03-24",
+   "end": "2027-03-27",
+   "prec": "day",
+   "title": [
+    "Боаоский азиатский форум",
+    "Boao Forum for Asia"
+   ],
+   "place": [
+    "Боао, остров Хайнань, Китай",
+    "Boao, Hainan, China"
+   ],
+   "desc": [
+    "Ежегодный форум об экономической интеграции и развитии Азии.",
+    "Annual forum on Asian economic integration and development."
+   ],
+   "url": "https://www.boaoforum.org/",
+   "official": true
+  },
+  {
+   "id": "epc10",
+   "start": "2027-04-01",
+   "end": "2027-04-30",
+   "prec": "month",
+   "title": [
+    "10-й саммит Европейского политического сообщества",
+    "10th European Political Community Summit"
+   ],
+   "place": [
+    "The Circle, Цюрих, Швейцария",
+    "The Circle, Zurich, Switzerland"
+   ],
+   "desc": [
+    "Встреча лидеров европейских стран, в том числе не входящих в ЕС. Точные даты пока не объявлены.",
+    "Meeting of European leaders, including from outside the EU. Exact dates not yet announced."
+   ],
+   "url": "https://www.sif.admin.ch/en/newnsb/V5jb9j-NIHZR",
+   "official": true
+  },
+  {
+   "id": "imfs27",
+   "start": "2027-04-12",
+   "end": "2027-04-18",
+   "prec": "day",
+   "title": [
+    "Весенние встречи МВФ и Всемирного банка",
+    "IMF and World Bank Spring Meetings"
+   ],
+   "place": [
+    "Вашингтон, США",
+    "Washington, D.C., USA"
+   ],
+   "desc": [
+    "Министры финансов и центробанки обсуждают мировую экономику, долги и развитие.",
+    "Finance ministers and central banks discuss the world economy, debt and development."
+   ],
+   "url": "https://www.worldbank.org/en/meetings",
+   "official": true
+  },
+  {
+   "id": "asean50",
+   "start": "2027-05-09",
+   "end": "2027-05-13",
+   "prec": "day",
+   "title": [
+    "50-й саммит АСЕАН",
+    "50th ASEAN Summit"
+   ],
+   "place": [
+    "Сингапур",
+    "Singapore"
+   ],
+   "desc": [
+    "Саммит стран Юго-Восточной Азии под председательством Сингапура.",
+    "Summit of Southeast Asian states under Singapore’s chairship."
+   ],
+   "url": "https://asean.org/",
+   "official": true
+  },
+  {
+   "id": "wha80",
+   "start": "2027-05-23",
+   "end": "2027-05-30",
+   "prec": "day",
+   "title": [
+    "80-я Всемирная ассамблея здравоохранения",
+    "80th World Health Assembly"
+   ],
+   "place": [
+    "Женева, Швейцария",
+    "Geneva, Switzerland"
+   ],
+   "desc": [
+    "Высший руководящий орган ВОЗ: глобальная политика здравоохранения и бюджет.",
+    "The decision-making body of WHO: global health policy and budget."
+   ],
+   "url": "https://www.who.int/about/governance/world-health-assembly",
+   "official": true
+  },
+  {
+   "id": "shangri27",
+   "start": "2027-05-28",
+   "end": "2027-05-30",
+   "prec": "day",
+   "title": [
+    "Диалог Шангри-Ла",
+    "IISS Shangri-La Dialogue"
+   ],
+   "place": [
+    "Сингапур",
+    "Singapore"
+   ],
+   "desc": [
+    "Встреча министров обороны и военных по безопасности в Азии.",
+    "Defence ministers and military chiefs meet on Asian security."
+   ],
+   "url": "https://www.iiss.org/events/",
+   "official": true
+  },
+  {
+   "id": "ilc115",
+   "start": "2027-05-31",
+   "end": "2027-06-11",
+   "prec": "day",
+   "title": [
+    "115-я Международная конференция труда",
+    "115th International Labour Conference"
+   ],
+   "place": [
+    "Женева, Швейцария",
+    "Geneva, Switzerland"
+   ],
+   "desc": [
+    "Правительства, работодатели и профсоюзы принимают международные трудовые нормы.",
+    "Governments, employers and unions adopt international labour standards."
+   ],
+   "url": "https://www.ilo.org/international-labour-conference",
+   "official": true
+  },
+  {
+   "id": "spief27",
+   "start": "2027-06-16",
+   "end": "2027-06-19",
+   "prec": "day",
+   "title": [
+    "Петербургский международный экономический форум",
+    "St. Petersburg International Economic Forum"
+   ],
+   "place": [
+    "Санкт-Петербург, Россия",
+    "St. Petersburg, Russia"
+   ],
+   "desc": [
+    "Ежегодный экономический форум с участием властей и бизнеса.",
+    "Annual economic forum of government and business."
+   ],
+   "url": "https://forum-spb.ru/",
+   "official": true
+  },
+  {
+   "id": "sco27",
+   "start": "2027-08-01",
+   "end": "2027-08-31",
+   "prec": "month",
+   "title": [
+    "Саммит ШОС",
+    "Shanghai Cooperation Organisation Summit"
+   ],
+   "place": [
+    "Исламабад, Пакистан",
+    "Islamabad, Pakistan"
+   ],
+   "desc": [
+    "Совет глав государств ШОС: безопасность и экономика Евразии. Точные даты пока не объявлены.",
+    "SCO Council of Heads of State on Eurasian security and economy. Exact dates not yet announced."
+   ],
+   "url": "https://eng.sectsco.org/",
+   "official": true
+  },
+  {
+   "id": "iaea71",
+   "start": "2027-09-13",
+   "end": "2027-09-17",
+   "prec": "day",
+   "title": [
+    "71-я Генеральная конференция МАГАТЭ",
+    "71st IAEA General Conference"
+   ],
+   "place": [
+    "Вена, Австрия",
+    "Vienna, Austria"
+   ],
+   "desc": [
+    "Государства-члены решают вопросы мирного атома, гарантий и ядерной безопасности.",
+    "Member states address peaceful nuclear use, safeguards and safety."
+   ],
+   "url": "https://www.iaea.org/events/evt2505290",
+   "official": true
+  },
+  {
+   "id": "unga82",
+   "start": "2027-09-21",
+   "end": "2027-09-21",
+   "prec": "day",
+   "title": [
+    "Открытие общей дискуссии 82-й Генассамблеи ООН",
+    "82nd UN General Assembly: general debate opens"
+   ],
+   "place": [
+    "Штаб-квартира ООН, Нью-Йорк, США",
+    "UN Headquarters, New York, USA"
+   ],
+   "desc": [
+    "Неделя высокого уровня: выступления глав государств и правительств.",
+    "High-level week: speeches by heads of state and government."
+   ],
+   "url": "https://gadebate.un.org/",
+   "official": true
+  },
+  {
+   "id": "sdg27",
+   "start": "2027-09-01",
+   "end": "2027-09-30",
+   "prec": "month",
+   "title": [
+    "Саммит по целям устойчивого развития",
+    "SDG Summit"
+   ],
+   "place": [
+    "Штаб-квартира ООН, Нью-Йорк, США",
+    "UN Headquarters, New York, USA"
+   ],
+   "desc": [
+    "Обзор выполнения Целей устойчивого развития на уровне лидеров.",
+    "Leaders review progress on the Sustainable Development Goals."
+   ],
+   "url": "https://hlpf.un.org/SDGSummit2027",
+   "official": true
+  },
+  {
+   "id": "imfa27",
+   "start": "2027-10-04",
+   "end": "2027-10-09",
+   "prec": "day",
+   "title": [
+    "Ежегодные собрания МВФ и Всемирного банка",
+    "IMF and World Bank Annual Meetings"
+   ],
+   "place": [
+    "Вашингтон, США",
+    "Washington, D.C., USA"
+   ],
+   "desc": [
+    "Главная ежегодная встреча двух институтов по финансам и развитию.",
+    "The two institutions’ main annual meeting on finance and development."
+   ],
+   "url": "https://www.worldbank.org/en/meetings",
+   "official": true
+  },
+  {
+   "id": "apec27",
+   "start": "2027-11-05",
+   "end": "2027-11-11",
+   "prec": "day",
+   "title": [
+    "Неделя лидеров АТЭС",
+    "APEC Economic Leaders’ Week"
+   ],
+   "place": [
+    "Фукуок, Вьетнам",
+    "Phu Quoc, Vietnam"
+   ],
+   "desc": [
+    "Лидеры экономик Азиатско-Тихоокеанского региона: торговля и инвестиции.",
+    "Leaders of Asia-Pacific economies on trade and investment."
+   ],
+   "url": "https://www.apec.org/",
+   "official": true
+  },
+  {
+   "id": "cop32",
+   "start": "2027-11-08",
+   "end": "2027-11-19",
+   "prec": "day",
+   "title": [
+    "COP32: Конференция ООН по климату",
+    "COP32 UN Climate Change Conference"
+   ],
+   "place": [
+    "Аддис-Абеба, Эфиопия",
+    "Addis Ababa, Ethiopia"
+   ],
+   "desc": [
+    "Переговоры о сокращении выбросов, адаптации и климатическом финансировании.",
+    "Talks on emissions, adaptation and climate finance."
+   ],
+   "url": "https://unfccc.int/",
+   "official": true
+  },
+  {
+   "id": "g20-27",
+   "start": "2027-11-27",
+   "end": "2027-11-28",
+   "prec": "day",
+   "title": [
+    "Саммит «Большой двадцатки»",
+    "G20 Leaders’ Summit"
+   ],
+   "place": [
+    "Manchester Central, Манчестер, Великобритания",
+    "Manchester Central, Manchester, UK"
+   ],
+   "desc": [
+    "22-й саммит крупнейших экономик мира под председательством Великобритании.",
+    "22nd summit of the major economies under the UK presidency."
+   ],
+   "url": "https://www.gov.uk/government/news/manchester-to-host-world-leaders-at-the-2027-g20-summit",
+   "official": true
+  },
+  {
+   "id": "g7-27",
+   "start": null,
+   "end": null,
+   "prec": "tba",
+   "title": [
+    "Саммит G7",
+    "G7 Summit"
+   ],
+   "place": [
+    "США, место уточняется",
+    "USA, venue to be announced"
+   ],
+   "desc": [
+    "53-й саммит под председательством США. Даты пока не объявлены.",
+    "53rd summit under the US presidency. Dates not yet announced."
+   ],
+   "url": "https://groupofnations.com/g7-usa-2027/",
+   "official": false
+  },
+  {
+   "id": "brics19",
+   "start": null,
+   "end": null,
+   "prec": "tba",
+   "title": [
+    "19-й саммит БРИКС",
+    "19th BRICS Summit"
+   ],
+   "place": [
+    "Китай, город уточняется",
+    "China, city to be announced"
+   ],
+   "desc": [
+    "Саммит под председательством Китая. Даты и город пока не объявлены.",
+    "Summit under China’s chairship. Dates and city not yet announced."
+   ],
+   "url": "https://www.thehindu.com/news/international/india-hands-over-brics-chairship-to-china/article71838048.ece/amp/",
+   "official": false
+  }
+ ]
+}
