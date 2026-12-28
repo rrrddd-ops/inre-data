@@ -1,0 +1,50 @@
+{
+ "updated": "2026-12-28",
+ "items": [
+  {
+   "id": "esc",
+   "title": [
+    "Европейский корпус солидарности",
+    "European Solidarity Corps"
+   ],
+   "age": [
+    18,
+    30
+   ],
+   "desc": [
+    "Волонтёрские проекты в Европе и за её пределами от двух недель до года. Оплачиваются дорога, жильё, питание, страховка и карманные деньги. Для жителей стран ЕС и ряда других стран.",
+    "Volunteering projects in Europe and beyond lasting from two weeks to a year. Travel, accommodation, food, insurance and pocket money are covered. For residents of EU countries and some other countries."
+   ],
+   "url": "https://youth.europa.eu/solidarity/young-people/volunteering_en"
+  },
+  {
+   "id": "unv",
+   "title": [
+    "Единая платформа волонтёров ООН",
+    "UN Unified Volunteer Platform"
+   ],
+   "age": null,
+   "desc": [
+    "Платформа программы «Добровольцы ООН»: набор волонтёров для агентств ООН, в том числе онлайн-задания.",
+    "The platform of the UN Volunteers programme: assignments with UN agencies, including online volunteering."
+   ],
+   "url": "https://app.unv.org/"
+  },
+  {
+   "id": "eyp-vol",
+   "title": [
+    "Волонтёры Европейского молодёжного парламента",
+    "European Youth Parliament volunteers"
+   ],
+   "age": [
+    15,
+    24
+   ],
+   "desc": [
+    "Сессии EYP организуют сами участники: можно стать организатором, модератором комитета или журналистом сессии.",
+    "EYP sessions are run by young volunteers: you can join as an organiser, committee chair or session journalist."
+   ],
+   "url": "https://eyp.org/"
+  }
+ ]
+}

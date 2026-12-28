@@ -21,7 +21,7 @@ jobs:
         run: python3 scripts/update.py
       - name: Validate JSON
         run: |
-          for f in events.json youth.json youth-feed.json volunteering.json; do
+          for f in events.json youth.json youth-feed.json volunteering.json volunteer-platforms.json; do
             [ -f "$f" ] && python3 -m json.tool "$f" > /dev/null && echo "ok $f"
           done
       - name: Commit changes

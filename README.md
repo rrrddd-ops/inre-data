@@ -8,6 +8,7 @@ Open data feeds for **InRe**, a non-commercial study app for international relat
 | `youth.json` | Flagship international programmes for ages 16–20 (forums, exchanges, camps, competitions) | Curated by hand from official sites |
 | `youth-feed.json` | New calls for conferences and exchanges, plus the Eurodesk programme catalogue | Automatically, every day |
 | `volunteering.json` | Open volunteering calls for students | Automatically, every day |
+| `volunteer-platforms.json` | Permanent volunteering programmes | Curated by hand from official sites |
 
 The daily job is `.github/workflows/update.yml`, which runs `scripts/update.py` (Python standard library only).
 
