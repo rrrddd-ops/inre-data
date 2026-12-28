@@ -159,9 +159,13 @@ def collect(sources, errors):
             continue
         for it in got:
             key = re.sub(r"\W+", "", it["title"].lower())[:60]
-            if it["id"] in seen or key in seen:
+            # Same call reposted by another site: same first words and same deadline.
+            t = re.sub(r"\([^)]*\)", " ", it["title"].lower())
+            t = re.sub(r"^\W*(call for (applications|participants|proposals)|apply now|applications? (are )?open( for)?)\W*", "", t)
+            topic = " ".join(re.findall(r"[a-z]{3,}", t)[:3]) + "|" + (it["deadline"] or "")
+            if it["id"] in seen or key in seen or (it["deadline"] and topic in seen):
                 continue
-            seen.update((it["id"], key))
+            seen.update((it["id"], key, topic))
             items.append(it)
     items.sort(key=lambda i: (i["deadline"] or "9999", i["published"]), reverse=False)
     dated = [i for i in items if i["deadline"]]
