@@ -31,7 +31,8 @@
     "Young people meet Members of the European Parliament for debates, workshops and exchange of ideas. Taking part is free; travel and accommodation are at your own cost."
    ],
    "url": "https://european-youth-event.europarl.europa.eu/en/",
-   "source": "https://european-youth-event.europarl.europa.eu/en/"
+   "source": "https://european-youth-event.europarl.europa.eu/en/",
+   "closed": false
   },
   {
    "id": "yygs27",
@@ -63,7 +64,8 @@
     "Two-week academic programme for high-school students with a Politics, Law & Economics track. Tuition is USD 7,500; need-based aid covers up to 100% for all countries; travel is not covered."
    ],
    "url": "https://globalscholars.yale.edu/",
-   "source": "https://globalscholars.yale.edu/eligibility"
+   "source": "https://globalscholars.yale.edu/eligibility",
+   "closed": false
   },
   {
    "id": "bftf27",
@@ -95,7 +97,8 @@
     "Four-week U.S. Department of State programme on diplomacy, media and civic education for teenagers from Europe and the United States. Ask the U.S. embassy in your country whether it takes part."
    ],
    "url": "https://education.purdue.edu/programs/ben-franklin-institute/",
-   "source": "https://education.purdue.edu/programs/ben-franklin-institute/"
+   "source": "https://education.purdue.edu/programs/ben-franklin-institute/",
+   "closed": false
   },
   {
    "id": "discovereu27",
@@ -127,7 +130,8 @@
     "A free travel pass to explore Europe, mostly by rail, for 18-year-old citizens and residents of EU Member States and countries associated to Erasmus+."
    ],
    "url": "https://youth.europa.eu/discovereu_en",
-   "source": "https://youth.europa.eu/discovereu_en"
+   "source": "https://youth.europa.eu/discovereu_en",
+   "closed": false
   },
   {
    "id": "erasmus-ye",
@@ -159,7 +163,8 @@
     "Short group exchanges outside school: workshops, debates, role plays. The Erasmus+ grant supports travel and activity costs. You take part through a youth organisation."
    ],
    "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/youth-exchanges-and-activities",
-   "source": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/youth-exchanges-and-activities"
+   "source": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/youth-exchanges-and-activities",
+   "closed": false
   },
   {
    "id": "eyp",
@@ -191,7 +196,8 @@
     "Regional, national and international sessions where participants draft and defend resolutions in committees. Open to young people based in Europe, not only the EU. Terms and fees depend on the session."
    ],
    "url": "https://eyp.org/",
-   "source": "https://youth.europa.eu/get-involved/democratic-participation/express-your-opinions-european-youth-parliament_en"
+   "source": "https://youth.europa.eu/get-involved/democratic-participation/express-your-opinions-european-youth-parliament_en",
+   "closed": false
   },
   {
    "id": "uwc27",
@@ -223,7 +229,8 @@
     "International boarding schools offering the IB Diploma. Most students apply through their national committee; financial support is available."
    ],
    "url": "https://www.uwc.org/how-to-apply",
-   "source": "https://www.uwc.org/how-to-apply"
+   "source": "https://www.uwc.org/how-to-apply",
+   "closed": false
   },
   {
    "id": "rise",
@@ -255,7 +262,8 @@
     "A Schmidt Futures and Rhodes Trust programme: winners get need-based higher-education scholarships, mentoring and a residential summit. Check the site to see whether applications are open."
    ],
    "url": "https://www.risefortheworld.org/",
-   "source": "https://www.risefortheworld.org/"
+   "source": "https://www.risefortheworld.org/",
+   "closed": false
   },
   {
    "id": "flex",
@@ -284,7 +292,8 @@
     "A high-school exchange funded by the U.S. Department of State: a year at a U.S. school with a host family. Check the site for eligible countries and age limits."
    ],
    "url": "https://www.discoverflexglobal.org/",
-   "source": "https://www.discoverflexglobal.org/"
+   "source": "https://www.discoverflexglobal.org/",
+   "closed": true
   },
   {
    "id": "ecosoc27",
@@ -313,7 +322,8 @@
     "The main UN platform for dialogue between young people and Member States on the Sustainable Development Goals. Sessions are webcast."
    ],
    "url": "https://www.un.org/en/desa-en/ecosoc-youth-forum",
-   "source": "https://www.un.org/en/desa-en/ecosoc-youth-forum"
+   "source": "https://www.un.org/en/desa-en/ecosoc-youth-forum",
+   "closed": false
   },
   {
    "id": "oyw27",
@@ -345,7 +355,8 @@
     "A summit of young leaders from over 190 countries. Attendance is paid, but fully funded scholarships cover travel, accommodation and meals."
    ],
    "url": "https://www.oneyoungworld.com/summit",
-   "source": "https://www.oneyoungworld.com/scholarships"
+   "source": "https://www.oneyoungworld.com/scholarships",
+   "closed": false
   },
   {
    "id": "afs27",
@@ -377,7 +388,8 @@
     "A gathering of young leaders from over 100 countries. Attendance is paid; scholarships are available."
    ],
    "url": "https://www.youthassembly.org/",
-   "source": "https://www.youthassembly.org/scholarships/"
+   "source": "https://www.youthassembly.org/scholarships/",
+   "closed": false
   },
   {
    "id": "alpbach27",
@@ -409,7 +421,8 @@
     "The scholarship programme of a forum on the future of Europe: seminars and talks with politicians and scholars. For citizens of the Global South the age limit is 35."
    ],
    "url": "https://www.alpbach.org/blog/scholarship-programme",
-   "source": "https://www.alpbach.org/blog/scholarship-programme"
+   "source": "https://www.alpbach.org/blog/scholarship-programme",
+   "closed": false
   },
   {
    "id": "coe",
@@ -438,7 +451,8 @@
     "The Council of Europe Youth Department regularly recruits participants for conferences, study sessions and the Youth Peace Camp. Age and terms are set in each call; many are for ages 18–30."
    ],
    "url": "https://www.coe.int/en/web/youth/calls-for-participants",
-   "source": "https://www.coe.int/en/web/youth/calls-for-participants"
+   "source": "https://www.coe.int/en/web/youth/calls-for-participants",
+   "closed": false
   },
   {
    "id": "dachau27",
@@ -470,7 +484,8 @@
     "Two weeks of workshops on history, nationalism and discrimination with participants from dozens of countries. Fee EUR 260–360; a few free places through the Max Mannheimer Scholarship."
    ],
    "url": "https://www.iym-dachau.com/",
-   "source": "https://www.iym-dachau.com/"
+   "source": "https://www.iym-dachau.com/",
+   "closed": false
   },
   {
    "id": "thimun27",
@@ -499,7 +514,8 @@
     "One of the largest Model UN conferences for secondary-school students; the 2027 theme is seas and oceans."
    ],
    "url": "https://thehague.thimun.org/",
-   "source": "https://foundation.thimun.org/thimun-dates-for-upcoming-conferences/"
+   "source": "https://foundation.thimun.org/thimun-dates-for-upcoming-conferences/",
+   "closed": true
   },
   {
    "id": "worldmun27",
@@ -528,7 +544,8 @@
     "The 35th session of Harvard’s international Model UN for university students. Attendance is paid."
    ],
    "url": "https://www.worldmun.org/",
-   "source": "https://www.worldmun.org/questions"
+   "source": "https://www.worldmun.org/questions",
+   "closed": false
   },
   {
    "id": "meus27",
@@ -560,7 +577,8 @@
     "A simulation of EU decision-making inside the European Parliament; the anniversary edition teaches how to run such models. Watch for next year’s call."
    ],
    "url": "https://meu-strasbourg.org/",
-   "source": "https://youth.europa.eu/get-involved/democratic-participation/choose-your-role-model-european-union_en"
+   "source": "https://youth.europa.eu/get-involved/democratic-participation/choose-your-role-model-european-union_en",
+   "closed": true
   },
   {
    "id": "liysf27",
@@ -592,7 +610,8 @@
     "A two-week forum for students interested in science and technology: lectures and visits to labs and universities. Attendance is paid."
    ],
    "url": "https://www.liysf.org.uk/",
-   "source": "https://www.liysf.org.uk/"
+   "source": "https://www.liysf.org.uk/",
+   "closed": false
   },
   {
    "id": "jl",
@@ -624,7 +643,8 @@
     "An essay competition in politics, economics, philosophy, history and law for students under 19."
    ],
    "url": "https://www.johnlockeinstitute.com/essay-competition",
-   "source": "https://www.johnlockeinstitute.com/essay-competition"
+   "source": "https://www.johnlockeinstitute.com/essay-competition",
+   "closed": false
   }
  ]
 }
