@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-29T10:01:49Z",
+ "updated": "2026-12-29T18:18:32Z",
  "ru": {
   "items": [
+   {
+    "t": "На досрочных президентских выборах в Сербии победил кандидат от «Студенческого списка» Радомир Саичич.",
+    "u": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%B8%D1%87%D0%B8%D1%87,_%D0%A0%D0%B0%D0%B4%D0%BE%D0%BC%D0%B8%D1%80"
+   },
    {
     "t": "Вооружённые силы США нанесли удар по военным объектам в порту Гаваны, Куба разрывает дипломатические отношения с Вашингтоном.",
     "u": "https://ru.wikipedia.org/wiki/%D0%90%D0%B2%D0%B8%D0%B0%D1%83%D0%B4%D0%B0%D1%80_%D0%A1%D0%A8%D0%90_%D0%BF%D0%BE_%D0%9A%D1%83%D0%B1%D0%B5_(2026)"
@@ -21,10 +25,6 @@
    {
     "t": "На церемонии вручения The Game Awards компьютерная игра Grand Theft Auto VI получила восемь наград из девяти номинаций, в том числе «Игра года».",
     "u": "https://ru.wikipedia.org/wiki/The_Game_Awards_2026"
-   },
-   {
-    "t": "Новым премьер-министром Израиля стал Гади Айзенкот.",
-    "u": "https://ru.wikipedia.org/wiki/%D0%90%D0%B9%D0%B7%D0%B5%D0%BD%D0%BA%D0%BE%D1%82,_%D0%93%D0%B0%D0%B4%D0%B8"
    }
   ],
   "topics": [
@@ -89,6 +89,45 @@
  "log": [
   {
    "c": "conflict",
+   "t": "The Ivory Coast deploys 750 military personnel to Haiti to join the United Nations Gang Suppression Force, marking the country's first military deployment outside of Africa.",
+   "u": "https://www.upi.com/Top_News/World-News/2026/12/29/1671798559056/",
+   "s": "UPI",
+   "d": "2026-12-29",
+   "k": "Haitian conflict"
+  },
+  {
+   "c": "politics",
+   "t": "Hundreds of people gather outside the United States embassy in Nicosia, Cyprus, to protest against the American military strikes on Cuba, condemning the intervention as a violation of the United Nations Charter and of Cuba's sovereignty.",
+   "u": "https://cyprus-mail.com/2026/12/29/protest-outside-us-embassy-against-strikes-on-cuba",
+   "s": "Cyprus Mail",
+   "d": "2026-12-29",
+   "k": "2026 United States attack on Cuba"
+  },
+  {
+   "c": "economy",
+   "t": "The Philippine labor and employment department, announcing its jurisdiction over a dispute involving AirAsia Philippines, suspends the airline's planned layoff of 235 employees on January 1, 2027, as well as a labor strike by the pilots' union scheduled on December 31.",
+   "u": "https://newsinfo.inquirer.net/2365138/dole-steps-in-to-halt-airasia-layoffs-avert-dec-31-strike/",
+   "s": "Philippine Daily Inquirer",
+   "d": "2026-12-29"
+  },
+  {
+   "c": "disaster",
+   "t": "At least 23 people are killed when a record-breaking 75-hour continuous snowfall causes multiple snow avalanches and a rockslide in Jammu and Kashmir, India.",
+   "u": "https://www.indiatoday.in/india/jammu-and-kashmir/story/kashmir-snowfall-16-dead-avalanches-rockslide-sonamarg-evacuations-3070566-2026-12-29",
+   "s": "India Today",
+   "d": "2026-12-29",
+   "k": "2026–2027 El Niño event"
+  },
+  {
+   "c": "disaster",
+   "t": "The government of Tamil Nadu, India, which has a population of 77.6 million people, declares a state of emergency across all 38 districts due to widespread drought, and allocates Rs 6,000 crore (US$640.7 million) for relief efforts.",
+   "u": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-drought-all-38-districts-rs-6000-crore-relief-ptag-3070606-2026-12-29",
+   "s": "India Today",
+   "d": "2026-12-29",
+   "k": "2026–2027 El Niño event"
+  },
+  {
+   "c": "conflict",
    "t": "Saudi Arabia intercepts three drones over its airspace fired by the Houthis from the Houthi-controlled territory of Yemen.",
    "u": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest",
    "s": "Al Jazeera",
@@ -97,7 +136,7 @@
   },
   {
    "c": "conflict",
-   "t": "The Houthi-run Saba News Agency reports that over ten people were killed and several others wounded in a Saudi Arabian attack in Mocha, Yemen.",
+   "t": "The Houthi-run Saba News Agency reports that 28 people were killed, twelve were wounded and several others are missing following a Saudi Arabian airstrike in Mocha, Yemen.",
    "u": "https://www.reuters.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-reported-saudi-strike-yemens-mocha-2026-12-28/",
    "s": "Reuters",
    "d": "2026-12-28",
@@ -145,7 +184,7 @@
   },
   {
    "c": "conflict",
-   "t": "Cuba severs diplomatic relations with the United States in response to the attacks, plus expelling U.S. personnel and suspending deportation flights.",
+   "t": "Cuba severs diplomatic relations with the United States in response to the attacks, and expels U.S. personnel and suspends deportation flights.",
    "u": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/cuba-breaks-off-diplomatic-ties-with-the-u-s--4nosE0VapDmhQ2HPNVI9",
    "s": "The Wall Street Journal",
    "d": "2026-12-28",
@@ -177,150 +216,19 @@
   },
   {
    "c": "disaster",
-   "t": "Six people are killed and ten others are injured when a vehicle carrying cricket players collides with a truck in Kurnool district, Andhra Pradesh, India.",
-   "u": "https://theprint.in/india/six-cricketers-killed-in-lorry-car-collision-in-andhra-cm-naidu-condoles/3137968/",
-   "s": "ThePrint",
-   "d": "2026-12-28"
+   "t": "At least 41 people are killed and over 70 more are injured after a truck crashes along the Lapai–Lambata road in Niger State, Nigeria.",
+   "u": "https://www.reuters.com/world/africa/truck-crash-kills-least-41-nigeria-2026-12-29/",
+   "s": "Reuters",
+   "d": "2026-12-28",
+   "k": "2026 Lapai-Lambata truck crash"
   },
   {
    "c": "disaster",
    "t": "Four occupants are killed and the remaining survivor is injured after a Embraer 145 crashes near the Sam Mbakwe Airport, Owerri, Nigeria.",
    "u": "https://punchng.com/just-in-owerri-aircraft-crash-death-toll-rises-to-four-one-survives/",
    "s": "The Punch",
-   "d": "2026-12-28"
-  },
-  {
-   "c": "conflict",
-   "t": "A Houthi missile hits a transformer at a power station in Jeddah, Saudi Arabia.",
-   "u": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia",
-   "s": "Middle East Eye",
-   "d": "2026-12-27",
-   "k": "Houthi–Saudi conflict"
-  },
-  {
-   "c": "conflict",
-   "t": "At least 18 people are killed near Taiz, Yemen, by a ballistic missile. The Houthis accuse Saudi Arabia of the attack, while Yemen's internationally-recognized government accuses the Houthis.",
-   "u": "https://www.reuters.com/world/middle-east/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports-2026-12-27/",
-   "s": "Reuters",
-   "d": "2026-12-27",
-   "k": "Siege of Taiz"
-  },
-  {
-   "c": "conflict",
-   "t": "A general of the Yemeni military is killed in combat while leading troops to break the siege.",
-   "u": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz",
-   "s": "Al Jazeera",
-   "d": "2026-12-27",
-   "k": "Siege of Taiz"
-  },
-  {
-   "c": "conflict",
-   "t": "Israel launches airstrikes on Hezbollah infrastructure in the Beqaa Valley, Lebanon, including a building in Al-Nabi Shayth.",
-   "u": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
-   "s": "The Guardian",
-   "d": "2026-12-27",
-   "k": "2026 Lebanon war"
-  },
-  {
-   "c": "conflict",
-   "t": "Sudan declares Ethiopia as an aggressor state, stating that units of the Rapid Support Forces had conducted attacks at the Gallabat–Metemma border from Ethiopian territory.",
-   "u": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
-   "s": "AFP via Euronews",
-   "d": "2026-12-27",
-   "k": "2026 Blue Nile campaign"
-  },
-  {
-   "c": "conflict",
-   "t": "A Detective Branch sub-inspector is killed and five others, including four police personnel, are critically injured when Awami League (BAL) activists open fire and detonate bombs at a police patrol in Jessore, Bangladesh.",
-   "u": "https://www.thedailystar.net/news/crime-justice/news/db-officer-killed-five-injured-awami-league-attack-jashore-police-4371096",
-   "s": "The Daily Star",
-   "d": "2026-12-27",
-   "k": "2026 Bangladesh political violence"
-  },
-  {
-   "c": "conflict",
-   "t": "A local Bangladesh Nationalist Party leader is killed and two others are injured when over 200 armed BAL supporters attack a sit-in protest in Pangsha Upazila, Rajbari District, Bangladesh.",
-   "u": "https://bdnews24.com/bangladesh/0nl28ak37u",
-   "s": "bdnews24",
-   "d": "2026-12-27",
-   "k": "2026 Bangladesh political violence"
-  },
-  {
-   "c": "conflict",
-   "t": "At least 12 police personnel are injured and two police vehicles are vandalised when Awami League supporters attack officers in Bhanga Upazila, Faridpur District, Bangladesh.",
-   "u": "https://www.thedailystar.net/news/crime-justice/news/12-police-personnel-injured-awami-league-attack-faridpur-4371126",
-   "s": "The Daily Star",
-   "d": "2026-12-27",
-   "k": "2026 Bangladesh political violence"
-  },
-  {
-   "c": "ir",
-   "t": "The 5th Lancang–Mekong Cooperation Leaders' Meeting takes place in Guilin, China.",
-   "u": "https://english.vov.vn/en/politics/pm-hung-attends-plenary-session-of-5th-lancang-mekong-cooperation-leaders-meeting-post1801656.vov",
-   "s": "Voice of Vietnam",
-   "d": "2026-12-27"
-  },
-  {
-   "c": "politics",
-   "t": "Serbians vote to elect a president between three candidates, Student List candidate Radomir Saičić, Socialist leader Ivica Dačić and Strength of Serbia leader Bogoljub Karić.",
-   "u": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
-   "s": "AFP via France 24",
-   "d": "2026-12-27",
-   "k": "2026 Serbian presidential election"
-  },
-  {
-   "c": "politics",
-   "t": "Student List candidate Radomir Saičić wins the election in a landslide victory with at least 85% of the vote, followed by Dačić in second place with under 10% of the vote.",
-   "u": "https://apnews.com/article/serbia-presidential-election-blast-students-f1614757a0eecef97e35f4d5d737ae8d",
-   "s": "AP",
-   "d": "2026-12-27",
-   "k": "2026 Serbian presidential election"
-  },
-  {
-   "c": "politics",
-   "t": "The Haitian electoral commission approves 19 of 33 applicants for the 2027 presidential election, excluding former presidents Michel Martelly and Jocelerme Privert, former first lady Martine Moïse, and former acting prime minister Claude Joseph from its preliminary list.",
-   "u": "https://www.reuters.com/world/americas/haiti-omits-former-president-candidate-list-2027-presidential-election-2026-12-27/",
-   "s": "Reuters",
-   "d": "2026-12-27",
-   "k": "2027 Haitian general election"
-  },
-  {
-   "c": "politics",
-   "t": "Barisan Nasional (BN) chairperson Ahmad Zahid Hamidi announces that BN's ministers and deputy ministers will remain in Malaysian prime minister Anwar Ibrahim's cabinet in compliance with King Ibrahim Iskandar's directive, following BN's December 21 withdrawal of support.",
-   "u": "https://www.manilatimes.net/2026/12/27/world/political-coalition-agrees-to-stay-in-malaysian-government/2497880",
-   "s": "AFP via The Manila Times",
-   "d": "2026-12-27"
-  },
-  {
-   "c": "law",
-   "t": "One person is killed and five others are injured in a mass shooting at a gurdwara in San Joaquin County, California, United States, with the suspect being arrested.",
-   "u": "https://www.reuters.com/world/us/six-people-wounded-shooting-sikh-place-worship-california-2026-12-28/",
-   "s": "Reuters",
-   "d": "2026-12-27",
-   "k": "2026 California Sikh temple shooting"
-  },
-  {
-   "c": "law",
-   "t": "Bangladeshi chief prosecutor Aminul Islam says authorities will arrest former prime minister Sheikh Hasina if she returns from exile in India. Hasina received a death sentence in absentia for crimes against humanity in 2025.",
-   "u": "https://www.afp.com/en/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor",
-   "s": "AFP",
-   "d": "2026-12-27",
-   "k": "Trial of Sheikh Hasina"
-  },
-  {
-   "c": "disaster",
-   "t": "Six people are killed and three are missing following a shipwreck during stormy weather off the coast of Río Verde Canton, Esmeraldas Province, Ecuador.",
-   "u": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms",
-   "s": "Al Jazeera",
-   "d": "2026-12-27",
-   "k": "2026–2027 El Niño event"
-  },
-  {
-   "c": "disaster",
-   "t": "Two people are killed and five others are injured when a SUV plunges into a ravine in Mussoorie, Uttarakhand, India.",
-   "u": "https://theprint.in/india/two-killed-five-injured-as-suv-carrying-tourists-falls-into-gorge-near-mussoorie/3137982/",
-   "s": "ThePrint",
-   "d": "2026-12-27"
+   "d": "2026-12-28",
+   "k": "2026 XEJet Embraer ERJ-145 crash"
   }
  ],
  "license": "CC BY-SA 4.0 (Wikipedia), abridged"
