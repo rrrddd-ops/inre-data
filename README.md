@@ -23,4 +23,4 @@ The daily job is `.github/workflows/update.yml`, which runs `scripts/update.py` 
 
 Only titles, short summaries, deadlines and links to the original pages are stored. Deadlines and age limits are extracted automatically and can be wrong: always check the official page before applying. All rights to the original texts belong to their publishers.
 
-Contact: bivaet1@proton.me
+Contact: bivaetsoftware@protonmail.com
