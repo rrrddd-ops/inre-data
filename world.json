@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:46:15Z",
+ "updated": "2026-12-29T10:01:49Z",
  "ru": {
   "items": [
    {
@@ -89,6 +89,38 @@
  "log": [
   {
    "c": "conflict",
+   "t": "Saudi Arabia intercepts three drones over its airspace fired by the Houthis from the Houthi-controlled territory of Yemen.",
+   "u": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest",
+   "s": "Al Jazeera",
+   "d": "2026-12-28",
+   "k": "Houthi–Saudi conflict"
+  },
+  {
+   "c": "conflict",
+   "t": "The Houthi-run Saba News Agency reports that over ten people were killed and several others wounded in a Saudi Arabian attack in Mocha, Yemen.",
+   "u": "https://www.reuters.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-reported-saudi-strike-yemens-mocha-2026-12-28/",
+   "s": "Reuters",
+   "d": "2026-12-28",
+   "k": "Houthi–Saudi conflict"
+  },
+  {
+   "c": "conflict",
+   "t": "At least three civilians are killed during fighting in Taiz, Yemen, between the Houthis and Yemen's internationally-recognized government backed by the Saudi-led coalition.",
+   "u": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest",
+   "s": "Al Jazeera",
+   "d": "2026-12-28",
+   "k": "Siege of Taiz"
+  },
+  {
+   "c": "conflict",
+   "t": "The Gazan health ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people. This number does not include those killed from cold, malnutrition, disease, severe weather, or building collapses.",
+   "u": "https://www.gulf-times.com/article/741062/region/gaza-war-death-toll-reaches-75000-health-ministry",
+   "s": "AFP via Gulf Times",
+   "d": "2026-12-28",
+   "k": "Gaza war"
+  },
+  {
+   "c": "conflict",
    "t": "The United States launches an attack on Havana Harbor in Havana, Cuba, triggering widespread international concern and condemnation. One person is injured in the strikes.",
    "u": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk",
    "s": "CNN",
@@ -120,44 +152,20 @@
    "k": "2026 United States attack on Cuba"
   },
   {
-   "c": "conflict",
-   "t": "Saudi Arabia intercepts three drones over its airspace fired by the Houthis from the Houthi-controlled territory of Yemen.",
-   "u": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest",
-   "s": "Al Jazeera",
-   "d": "2026-12-28",
-   "k": "Houthi–Saudi conflict"
-  },
-  {
-   "c": "conflict",
-   "t": "The Houthi-run Saba News Agency reports that over ten people were killed and several others wounded in a Saudi Arabian attack in Mocha, Yemen.",
-   "u": "https://www.reuters.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-reported-saudi-strike-yemens-mocha-2026-12-28/",
-   "s": "Reuters",
-   "d": "2026-12-28",
-   "k": "Houthi–Saudi conflict"
-  },
-  {
-   "c": "conflict",
-   "t": "At least three civilians are killed during fighting in Taiz, Yemen, between the Houthis and Yemen's internationally-recognized government backed by the Saudi-led coalition.",
-   "u": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest",
-   "s": "Al Jazeera",
-   "d": "2026-12-28",
-   "k": "Siege of Taiz"
-  },
-  {
-   "c": "conflict",
-   "t": "The Gazan health ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people. This number does not include those killed from cold, malnutrition, disease, severe weather, or building collapses.",
-   "u": "https://www.gulf-times.com/article/741062/region/gaza-war-death-toll-reaches-75000-health-ministry",
-   "s": "Gulf Times",
-   "d": "2026-12-28",
-   "k": "Gaza war"
-  },
-  {
    "c": "politics",
    "t": "Saddam Haftar is sworn in as the commander-in-chief of the Libyan Arab Armed Forces, succeeding his father Khalifa Haftar to become the de facto leader of the Government of National Stability.",
    "u": "https://www.newarab.com/news/new-commander-chief-eastern-libyas-army-sworn",
-   "s": "The New Arab",
+   "s": "MENA via The New Arab",
    "d": "2026-12-28",
    "k": "Libyan crisis"
+  },
+  {
+   "c": "law",
+   "t": "The Supreme Court of Thailand suspends 25 senators from their legislative duties pending a ruling on an Election Commission petition accusing 77 individuals of manipulating the results of the 2024 Senate election.",
+   "u": "https://philstarlife.com/news-and-views/325472-thai-court-suspends-25-senators-accused-vote-rigging",
+   "s": "AFP via The Philippine Star",
+   "d": "2026-12-28",
+   "k": "2024 Thai Senate election scandal"
   },
   {
    "c": "law",
@@ -168,25 +176,17 @@
    "k": "Capital punishment in Japan"
   },
   {
-   "c": "law",
-   "t": "Former Bangladeshi prime minister Sheikh Hasina arrives at the Petrapole border crossing in West Bengal, India, addresses the media for the first time since her 2024 ousting, and is denied entry into Bangladesh after waiting at the immigration check post, despite facing a death sentence for her role in the July massacre, and announces she will return to New Delhi.",
-   "u": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece",
-   "s": "The Hindu",
-   "d": "2026-12-28",
-   "k": "Trial of Sheikh Hasina, Bangladesh–India relations"
-  },
-  {
-   "c": "disaster",
-   "t": "Two people are killed and at least ten others are missing following a residential building collapse in Leverkusen, North Rhine-Westphalia, Germany.",
-   "u": "https://www.infranken.de/deutschland/hauseinsturz-leverkusen-zwei-tote-vier-ueberlebende-elf-vermisste-feuerwehr-widerspricht-geruechten-art-6421348",
-   "s": "inFranken",
-   "d": "2026-12-28"
-  },
-  {
    "c": "disaster",
    "t": "Six people are killed and ten others are injured when a vehicle carrying cricket players collides with a truck in Kurnool district, Andhra Pradesh, India.",
    "u": "https://theprint.in/india/six-cricketers-killed-in-lorry-car-collision-in-andhra-cm-naidu-condoles/3137968/",
    "s": "ThePrint",
+   "d": "2026-12-28"
+  },
+  {
+   "c": "disaster",
+   "t": "Four occupants are killed and the remaining survivor is injured after a Embraer 145 crashes near the Sam Mbakwe Airport, Owerri, Nigeria.",
+   "u": "https://punchng.com/just-in-owerri-aircraft-crash-death-toll-rises-to-four-one-survives/",
+   "s": "The Punch",
    "d": "2026-12-28"
   },
   {
@@ -306,6 +306,21 @@
    "s": "AFP",
    "d": "2026-12-27",
    "k": "Trial of Sheikh Hasina"
+  },
+  {
+   "c": "disaster",
+   "t": "Six people are killed and three are missing following a shipwreck during stormy weather off the coast of Río Verde Canton, Esmeraldas Province, Ecuador.",
+   "u": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms",
+   "s": "Al Jazeera",
+   "d": "2026-12-27",
+   "k": "2026–2027 El Niño event"
+  },
+  {
+   "c": "disaster",
+   "t": "Two people are killed and five others are injured when a SUV plunges into a ravine in Mussoorie, Uttarakhand, India.",
+   "u": "https://theprint.in/india/two-killed-five-injured-as-suv-carrying-tourists-falls-into-gorge-near-mussoorie/3137982/",
+   "s": "ThePrint",
+   "d": "2026-12-27"
   }
  ],
  "license": "CC BY-SA 4.0 (Wikipedia), abridged"
