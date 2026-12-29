@@ -1,0 +1,32 @@
+name: Update world events
+on:
+  schedule:
+    - cron: "41 */2 * * *"   # every 2 hours
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update-world
+  cancel-in-progress: false
+jobs:
+  world:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh world events
+        run: python3 scripts/world.py
+      - name: Validate JSON
+        run: python3 -m json.tool world.json > /dev/null && echo ok
+      - name: Commit changes
+        run: |
+          git config user.name "inre-feed-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add world.json
+          git diff --cached --quiet && { echo "No changes"; exit 0; }
+          git commit -m "World events update $(date -u +%FT%H:%MZ)"
+          git pull --rebase --autostash
+          git push
