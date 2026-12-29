@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:44:41Z",
+ "updated": "2026-12-29T00:46:15Z",
  "ru": {
   "items": [
    {
@@ -129,6 +129,14 @@
   },
   {
    "c": "conflict",
+   "t": "The Houthi-run Saba News Agency reports that over ten people were killed and several others wounded in a Saudi Arabian attack in Mocha, Yemen.",
+   "u": "https://www.reuters.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-reported-saudi-strike-yemens-mocha-2026-12-28/",
+   "s": "Reuters",
+   "d": "2026-12-28",
+   "k": "Houthi–Saudi conflict"
+  },
+  {
+   "c": "conflict",
    "t": "At least three civilians are killed during fighting in Taiz, Yemen, between the Houthis and Yemen's internationally-recognized government backed by the Saudi-led coalition.",
    "u": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest",
    "s": "Al Jazeera",
@@ -142,14 +150,6 @@
    "s": "Gulf Times",
    "d": "2026-12-28",
    "k": "Gaza war"
-  },
-  {
-   "c": "conflict",
-   "t": "At least 23 civilians are killed and 33 others are injured in clashes between the Sudanese Armed Forces and Rapid Support Forces in and around Metemma, Amhara Region, Ethiopia. The Amhara Fano National Movement claims an unverified casualty count of over 102 killed and 160 injured.",
-   "u": "https://mereja.com/index/840927",
-   "s": "Mereja",
-   "d": "2026-12-28",
-   "k": "Sudanese civil war, Amhara war"
   },
   {
    "c": "politics",
