@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:33:27Z",
+ "updated": "2026-12-30T22:29:56Z",
  "ru": {
   "items": [
    {
@@ -55,7 +55,7 @@
     "on": "Dec 28"
    },
    {
-    "t": "Flooding in Kinshasa, Democratic Republic of the Congo, kills 115 people and leaves 12 others missing.",
+    "t": "Flooding in Kinshasa, Democratic Republic of the Congo, leaves 115 people dead.",
     "u": "https://en.wikipedia.org/wiki/2026_Kinshasa_floods",
     "on": "Dec 24"
    },
@@ -89,6 +89,22 @@
  "log": [
   {
    "c": "conflict",
+   "t": "The Saudi-led coalition intercepts two drones and two cruise missiles fired by the Houthis towards Saudi Arabia.",
+   "u": "https://www.middleeastmonitor.com/20261230-saudi-led-coalition-intercepts-2-houthi-drones-2-cruise-missiles-targeting-saudi-arabia/",
+   "s": "Middle East Monitor",
+   "d": "2026-12-30",
+   "k": "Houthi–Saudi conflict"
+  },
+  {
+   "c": "conflict",
+   "t": "Multiple civilians are killed or wounded in Taiz, Yemen, by a ballistic missile fired by the Houthis.",
+   "u": "https://www.arabnews.com/middle-east/houthi-missile-kills-civilians-in-taiz-as-yemeni-forces-press-offensive-3018278",
+   "s": "Arab News",
+   "d": "2026-12-30",
+   "k": "Siege of Taiz"
+  },
+  {
+   "c": "conflict",
    "t": "Kursk Oblast governor Alexander Khinshtein reports at least ten deaths and over 25 injuries from a Ukrainian strike in Lgov, Russia.",
    "u": "https://edition.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk",
    "s": "CNN",
@@ -112,20 +128,12 @@
    "k": "Prisoners of war in the Russo-Ukrainian war"
   },
   {
-   "c": "conflict",
-   "t": "The Saudi-led coalition intercepts two drones and two cruise missiles fired by the Houthis towards Saudi Arabia.",
-   "u": "https://www.middleeastmonitor.com/20261230-saudi-led-coalition-intercepts-2-houthi-drones-2-cruise-missiles-targeting-saudi-arabia/",
-   "s": "Middle East Monitor",
+   "c": "economy",
+   "t": "The Filiz Sultan barge carrying the first of two floating power plants from the Turkish Karpowership energy company arrives in Lake Maracaibo in Zulia, Venezuela, to help ease daily blackouts, including major nationwide events in 2019 and 2024. It will start supplying energy to the Venezuelan national grid in one week.",
+   "u": "https://www.turkishminute.com/2026/12/30/turkish-energy-company-sends-first-floating-power-plant-to-venezuela/",
+   "s": "Turkish Minute",
    "d": "2026-12-30",
-   "k": "Houthi–Saudi conflict"
-  },
-  {
-   "c": "conflict",
-   "t": "Multiple civilians are killed or wounded in Taiz, Yemen, by a ballistic missile fired by the Houthis.",
-   "u": "https://www.arabnews.com/middle-east/houthi-missile-kills-civilians-in-taiz-as-yemeni-forces-press-offensive-3018278",
-   "s": "Arab News",
-   "d": "2026-12-30",
-   "k": "Siege of Taiz"
+   "k": "Zulia energy collapse"
   },
   {
    "c": "law",
