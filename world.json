@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:56:03Z",
+ "updated": "2026-12-30T07:18:57Z",
  "ru": {
   "items": [
    {
@@ -89,11 +89,27 @@
  "log": [
   {
    "c": "conflict",
-   "t": "The Houthis update the death toll from the Saudi Arabian airstrike on Mocha, Yemen, to 37 people killed.",
-   "u": "https://www.reuters.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-reported-saudi-strike-yemens-mocha-2026-12-28/",
+   "t": "Iran warns the South Korean navy that it will be held responsible for the consequences of expanding its naval operations closer to the Strait of Hormuz, after the Korean parliament approved the move following months of pressure from the United States.",
+   "u": "https://www.reuters.com/world/asia-pacific/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-2026-12-29/",
    "s": "Reuters",
    "d": "2026-12-29",
+   "k": "2026 Strait of Hormuz crisis, Iran–South Korea relations"
+  },
+  {
+   "c": "conflict",
+   "t": "The Houthis update the death toll from the Saudi Arabian airstrike on Mocha, Yemen, to 37 people killed.",
+   "u": "https://www.aljazeera.com/amp/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+   "s": "Al Jazeera",
+   "d": "2026-12-29",
    "k": "Houthi–Saudi conflict"
+  },
+  {
+   "c": "conflict",
+   "t": "The Federal Aviation Administration scales back its ban on airlines traveling to and from Cuba following U.S. strikes a day earlier.",
+   "u": "https://www.miamiherald.com/news/business/article318773303.html",
+   "s": "Miami Herald",
+   "d": "2026-12-29",
+   "k": "2026 United States attack on Cuba"
   },
   {
    "c": "conflict",
@@ -144,7 +160,7 @@
   },
   {
    "c": "politics",
-   "t": "Iraqi Prime Minister Ali al-Zaidi orders formations of the militia Harakat Hezbollah al-Nujaba to be detached and placed under the command of the Popular Mobilization Forces, as part of a campaign against Iranian-backed factions.",
+   "t": "Iraqi prime minister Ali al-Zaidi orders formations of the militia Harakat Hezbollah al-Nujaba to be detached and placed under the command of the Popular Mobilization Forces, as part of a campaign against Iranian-backed factions.",
    "u": "https://www.thenationalnews.com/news/mena/2026/12/29/iraq-pm-orders-pmfs-baghdad-belt-command-and-12th-brigade-to-split-from-iran-backed-nujaba-militia/",
    "s": "The National",
    "d": "2026-12-29"
@@ -205,7 +221,7 @@
   },
   {
    "c": "conflict",
-   "t": "The Gazan health ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people. This number does not include those killed from cold, malnutrition, disease, severe weather, or building collapses.",
+   "t": "The Gaza Health Ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people. This number does not include those killed from cold, malnutrition, disease, severe weather, or building collapses.",
    "u": "https://www.gulf-times.com/article/741062/region/gaza-war-death-toll-reaches-75000-health-ministry",
    "s": "AFP via Gulf Times",
    "d": "2026-12-28",
