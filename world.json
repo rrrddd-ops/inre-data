@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:44:12Z",
+ "updated": "2026-12-31T21:04:21Z",
  "ru": {
   "items": [
    {
@@ -60,8 +60,8 @@
     "on": "Dec 24"
    },
    {
-    "t": "Catherine Pollard of Guyana is appointed as caretaker secretary-general of the United Nations following a stalemate in the Security Council.",
-    "u": "https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection",
+    "t": "Catherine Pollard of Guyana is appointed as caretaker secretary-general of the United Nations amid a stalemate in the Security Council.",
+    "u": "https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Nations_Secretary-General_selection",
     "on": "Dec 23"
    },
    {
@@ -97,7 +97,7 @@
   },
   {
    "c": "economy",
-   "t": "Bangladesh Bank announces the liquidation of Padma Bank after roughly 89% of its loans defaulted, the first closure of a commercial bank in the history of banking in Bangladesh.",
+   "t": "Bangladesh Bank announces the liquidation of Padma Bank after roughly 89% of its loans defaulted, the first closure of a commercial bank in the country.",
    "u": "https://www.thedailystar.net/business/news/bangladesh-bank-liquidate-padma-bank-4374446",
    "s": "The Daily Star",
    "d": "2026-12-31",
@@ -105,9 +105,9 @@
   },
   {
    "c": "disaster",
-   "t": "At least 28 people are killed and 63 others are reported missing after an avalanche strikes Gurez, Jammu and Kashmir, India.",
-   "u": "https://www.afp.com/en/more-60-feared-killed-avalanche-indian-kashmir",
-   "s": "AFP",
+   "t": "At least 65 people are killed and dozens are reported missing after an avalanche struck in the past days in Gurez, Jammu and Kashmir, India.",
+   "u": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir",
+   "s": "Al Jazeera",
    "d": "2026-12-31",
    "k": "2026 Gurez avalanche"
   },
@@ -117,6 +117,14 @@
    "u": "https://apnews.com/article/bus-crash-turkey-highway-aa53702c518c654ac41fb3e0f4e53b88",
    "s": "AP",
    "d": "2026-12-31"
+  },
+  {
+   "c": "conflict",
+   "t": "A Wall Street Journal report confirms that Ukraine sent 300 soldiers to Sudan to support the Rapid Support Forces during the siege of El Fasher.",
+   "u": "https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479",
+   "s": "Wall Street Journal",
+   "d": "2026-12-30",
+   "k": "Sudanese civil war"
   },
   {
    "c": "conflict",
@@ -191,16 +199,17 @@
   },
   {
    "c": "disaster",
-   "t": "Six people are killed and 14 others are injured after a roof of a building housing factory workers collapsed in Sheikhupura, Pakistan.",
-   "u": "https://www.dawn.com/news/2054749/death-toll-from-sheikhupura-roof-collapse-rises-to-6",
-   "s": "Dawn",
-   "d": "2026-12-30"
+   "t": "The death toll from the floods rises to 123, with eight people still missing.",
+   "u": "https://www.radiookapi.net/2026/12/31/actualite/societe/inondations-kinshasa-le-bilan-salourdit-123-morts",
+   "s": "Radio Okapi in French",
+   "d": "2026-12-30",
+   "k": "2026 Kinshasa floods"
   },
   {
    "c": "disaster",
-   "t": "At least two people are killed and three others are injured when an Ecuadorian Air Force Beechcraft Super King Air overshoots the runway and crashes into a building.",
-   "u": "https://gulfnews.com/world/americas/ecuador-military-plane-crashes-near-cuenca-airport-leaving-dead-and-injured-1.500801129",
-   "s": "Gulf News",
+   "t": "Six people are killed and 14 others are injured after a roof of a building housing factory workers collapsed in Sheikhupura, Pakistan.",
+   "u": "https://www.dawn.com/news/2054749/death-toll-from-sheikhupura-roof-collapse-rises-to-6",
+   "s": "Dawn",
    "d": "2026-12-30"
   }
  ],
