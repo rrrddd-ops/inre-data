@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "items": [
-  {
-   "id": "opportunitydesk-180809",
-   "title": "African Migration & Health Policy Dialogue and Training Workshop 2027 (Funded)",
-   "url": "https://opportunitydesk.org/2026/12/07/african-migration-health-policy-dialogue-and-training-workshop-2027/",
-   "source": "Opportunity Desk",
-   "kind": "conference",
-   "published": "2026-12-07",
-   "deadline": "2026-12-30",
-   "age": null,
-   "funded": false,
-   "online": false,
-   "summary": "Applications are open for the African Migration & Health Policy Dialogue and Training Workshop 2027. Following the 2025 Winter School and the 2026 Spring School, the CoRE-MH is running an African Migration & Health…"
-  },
   {
    "id": "opportunitiesforyouth-45913",
    "title": "Camp Rising Sun 2027: Fully Funded International Leadership Summer Program in New York",
@@ -118,6 +105,19 @@
    "summary": "The Young Scientists Summer Program (YSSP) 2027, organised by the International Institute for Applied Systems Analysis (IIASA), offers PhD students an opportunity to conduct interdisciplinary research in Austria under…"
   },
   {
+   "id": "opportunitydesk-181562",
+   "title": "EJN Workshop for Communicators & Content Creators on Renewable Energy in Mumbai, India",
+   "url": "https://opportunitydesk.org/2026/12/31/ejn-workshop-for-communicators-content-creators-on-renewable-energy-in-mumbai-india/",
+   "source": "Opportunity Desk",
+   "kind": "conference",
+   "published": "2026-12-31",
+   "deadline": "2027-01-10",
+   "age": null,
+   "funded": false,
+   "online": false,
+   "summary": "Applications are open for the EJN Workshop for Communicators & Content Creators on Renewable Energy in Mumbai, India. The Earth Journalism Network (EJN) invites communicators and content creators to join a workshop on…"
+  },
+  {
    "id": "oyaop-163605",
    "title": "Global UGRAD 2027–2028 in the USA | Fully Funded",
    "url": "https://oyaop.com/opportunity/scholarships-and-fellowships/global-ugrad-2027-2028-in-the-usa-fully-funded/",
@@ -142,6 +142,38 @@
    "funded": true,
    "online": false,
    "summary": "The Yenching Global Symposium (YGS) 2027, organized by Yenching Academy of Peking University, is inviting applications from outstanding young leaders, university students, and recent graduates worldwide to participate…"
+  },
+  {
+   "id": "opportunitydesk-181511",
+   "title": "Global Landscapes Forum (GLF) Landscape Leadership Camp in Africa 2027",
+   "url": "https://opportunitydesk.org/2026/12/30/glf-landscape-leadership-camp-in-africa-2027/",
+   "source": "Opportunity Desk",
+   "kind": "conference",
+   "published": "2026-12-30",
+   "deadline": "2027-01-11",
+   "age": [
+    18,
+    35
+   ],
+   "funded": false,
+   "online": false,
+   "summary": "Are you a young student, professional, expert or visionary from Africa interested in nurturing positive change in Africa’s communities, landscapes and seascapes? Look no further! Apply now for a spot at the 2027…"
+  },
+  {
+   "id": "oyaop-163851",
+   "title": "GLF Landscape Leadership Camp 2027 in Africa, Kenya | Apply Now",
+   "url": "https://oyaop.com/opportunity/conferences/glf-landscape-leadership-camp-2027-in-africa-kenya-apply-now/",
+   "source": "OYA Opportunities",
+   "kind": "conference",
+   "published": "2026-12-31",
+   "deadline": "2027-01-11",
+   "age": [
+    18,
+    35
+   ],
+   "funded": true,
+   "online": false,
+   "summary": "2027 GLF Landscape Leadership Camp in Africa, Kenya | Apply by 11 January Applications are open for the 2027 Global Landscapes Forum (GLF) Landscape Leadership Camp, an international youth leadership opportunity taking…"
   },
   {
    "id": "opportunitydesk-179953",
@@ -200,6 +232,19 @@
    "funded": false,
    "online": false,
    "summary": "Applications are open for the Istanbul 2027 European Games Volunteer Programme, an international volunteering opportunity for people interested in sports, event management and cross-cultural experiences. The programme…"
+  },
+  {
+   "id": "opportunitydesk-181563",
+   "title": "EJN Virtual Media Workshop on Methane Reporting 2027",
+   "url": "https://opportunitydesk.org/2026/12/31/ejn-virtual-media-workshop-on-methane-reporting-2027/",
+   "source": "Opportunity Desk",
+   "kind": "conference",
+   "published": "2026-12-31",
+   "deadline": "2027-01-15",
+   "age": null,
+   "funded": false,
+   "online": true,
+   "summary": "Applications are open for the EJN Virtual Media Workshop on Methane Reporting 2027. Control of methane emissions needs public discussion, support from industry and enabling policies, all of which can be catalyzed…"
   },
   {
    "id": "opportunitiesforyouth-98998",
