@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:04:21Z",
+ "updated": "2027-01-01T03:16:04Z",
  "ru": {
   "items": [
    {
@@ -50,12 +50,12 @@
  "en": {
   "items": [
    {
-    "t": "The United States launches airstrikes against targets in Havana, Cuba.",
+    "t": "The United States launches airstrikes against targets in Havana, Cuba (anti-attack protest pictured).",
     "u": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
     "on": "Dec 28"
    },
    {
-    "t": "Flooding in Kinshasa, Democratic Republic of the Congo, leaves 115 people dead.",
+    "t": "Flooding in Kinshasa, Democratic Republic of the Congo, leaves 123 people dead.",
     "u": "https://en.wikipedia.org/wiki/2026_Kinshasa_floods",
     "on": "Dec 24"
    },
@@ -88,6 +88,30 @@
  },
  "log": [
   {
+   "c": "ir",
+   "t": "The exemption of Singaporean citizens from the Malaysia Digital Arrival Card ends, requiring them to fill out an online form before crossing the Malaysia–Singapore border.",
+   "u": "https://www.straitstimes.com/asia/smooth-start-to-malaysia-digital-arrival-card-rollout-for-singaporeans-but-enforcement-unclear",
+   "s": "The Straits Times",
+   "d": "2027-01-01",
+   "k": "Malaysia–Singapore relations"
+  },
+  {
+   "c": "health",
+   "t": "The Tobacco and Vapes Act 2026 enters into force in the United Kingdom, banning the sale of cigarettes and tobacco products to anyone born in 2009 or later.",
+   "u": "https://www.rnz.co.nz/news/world/3397366/law-creating-smoke-free-generation-enters-force-in-uk",
+   "s": "AFP via Radio New Zealand",
+   "d": "2027-01-01",
+   "k": "Smoking in the United Kingdom"
+  },
+  {
+   "c": "conflict",
+   "t": "The Saudi-led coalition and Yemen's internationally-recognized government announce that the Houthis have started laying naval mines in the southern Red Sea, and that the coalition's naval forces disarmed 26 mines along international shipping routes, while the Yemeni Navy found four mines washed ashore in the Midi district.",
+   "u": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-yemens-houthis-have-begun-laying-naval-mines-southern-2026-12-31/",
+   "s": "Reuters",
+   "d": "2026-12-31",
+   "k": "Red Sea crisis, Houthi–Saudi conflict"
+  },
+  {
    "c": "conflict",
    "t": "Three civilians, including an Al Jazeera cameraman, are killed following an airstrike on a hotel in Gedaref, Sudan.",
    "u": "https://sudantribune.com/article/322974",
@@ -113,14 +137,14 @@
   },
   {
    "c": "disaster",
-   "t": "Twenty-three people are killed and 25 others are injured when a tour bus crashes and plunges down a cliff in Erzurum, Erzurum Province, Turkey.",
+   "t": "23 people are killed and 25 others are injured when a tour bus crashes and plunges down a cliff in Erzurum, Erzurum Province, Turkey.",
    "u": "https://apnews.com/article/bus-crash-turkey-highway-aa53702c518c654ac41fb3e0f4e53b88",
    "s": "AP",
    "d": "2026-12-31"
   },
   {
    "c": "conflict",
-   "t": "A Wall Street Journal report confirms that Ukraine sent 300 soldiers to Sudan to support the Rapid Support Forces during the siege of El Fasher.",
+   "t": "A Wall Street Journal report claims that Ukraine sent 300 soldiers to Sudan to support the Rapid Support Forces during the siege of El Fasher.",
    "u": "https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479",
    "s": "Wall Street Journal",
    "d": "2026-12-30",
