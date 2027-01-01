@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-28",
+ "updated": "2027-01-01",
  "items": [
-  {
-   "id": "opportunitiesforyouth-99167",
-   "title": "Become a Woman in STEM Mentor in Kenya 2026: Apply to Inspire and Empower the Next Generation of Women in STEM",
-   "url": "https://opportunitiesforyouth.org/2026/12/10/become-a-woman-in-stem-mentor-in-kenya-2026-apply-to-inspire-and-empower-the-next-generation-of-women-in-stem/",
-   "source": "Opportunities for Youth",
-   "kind": "volunteer",
-   "published": "2026-12-10",
-   "deadline": "2026-12-31",
-   "age": null,
-   "funded": false,
-   "online": false,
-   "summary": "Introduction Are you a woman working in Science, Technology, Engineering and Mathematics (STEM), and would you like to use your professional experience to inspire and guide the next generation of female innovators? The…"
-  },
   {
    "id": "opportunitiesforyouth-98065",
    "title": "BBC Children in Need Advisory Committee Members (North East) 2027 – Voluntary Opportunity in the United Kingdom",
@@ -26,6 +13,22 @@
    "funded": false,
    "online": false,
    "summary": "The BBC is offering an opportunity for experienced and motivated individuals to join the BBC Children in Need Advisory Committee in the North East of England. This opportunity is designed for people who have knowledge…"
+  },
+  {
+   "id": "opportunitiesforyouth-100427",
+   "title": "EmpowerED Youth Advisory Group 2027: Apply for a €150 Monthly Stipend to Shape Global Comprehensive Sexuality Education",
+   "url": "https://opportunitiesforyouth.org/2026/12/30/empowered-youth-advisory-group-2027-apply-for-a-e150-monthly-stipend-to-shape-global-comprehensive-sexuality-education/",
+   "source": "Opportunities for Youth",
+   "kind": "volunteer",
+   "published": "2026-12-30",
+   "deadline": "2027-01-05",
+   "age": [
+    15,
+    29
+   ],
+   "funded": false,
+   "online": false,
+   "summary": "Young people interested in sexual and reproductive health, gender equality, youth participation and education have an opportunity to contribute to global development initiatives through the 2027 EmpowerED Youth Advisory…"
   },
   {
    "id": "opportunitiesforyouth-99997",
