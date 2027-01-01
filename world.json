@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:13:35Z",
+ "updated": "2027-01-01T21:28:44Z",
  "ru": {
   "items": [
    {
@@ -50,6 +50,16 @@
  "en": {
   "items": [
    {
+    "t": "In the United Kingdom, a law comes into force prohibiting anyone born after 2008 from ever legally buying tobacco.",
+    "u": "https://en.wikipedia.org/wiki/Tobacco_and_Vapes_Act_2026",
+    "on": "Jan 1"
+   },
+   {
+    "t": "An avalanche buries several villages in Gurez, Indian-administered Kashmir, killing at least 72 people.",
+    "u": "https://en.wikipedia.org/wiki/2026_Gurez_avalanche",
+    "on": "Dec 31"
+   },
+   {
     "t": "The United States launches airstrikes against targets in Havana, Cuba (protest pictured).",
     "u": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
     "on": "Dec 28"
@@ -58,16 +68,6 @@
     "t": "At least 52 people are killed in a series of Christmas holiday crowd crushes across Nigeria.",
     "u": "https://en.wikipedia.org/wiki/2026_Christmas_and_holiday_season_Nigeria_crowd_crushes",
     "on": "Dec 26"
-   },
-   {
-    "t": "A crowd crush at a concert in Yaoundé, Cameroon, leaves 21 people dead.",
-    "u": "https://en.wikipedia.org/wiki/2026_Yaound%C3%A9_crowd_crush",
-    "on": "Dec 26"
-   },
-   {
-    "t": "Flooding in Kinshasa, Democratic Republic of the Congo, leaves 123 people dead.",
-    "u": "https://en.wikipedia.org/wiki/2026_Kinshasa_floods",
-    "on": "Dec 24"
    }
   ],
   "topics": [
@@ -88,6 +88,38 @@
  },
  "log": [
   {
+   "c": "conflict",
+   "t": "The Yemeni Air Force launches five airstrikes on the Houthis in the Taiz Governorate, Yemen.",
+   "u": "https://aje.news/xmjeo3?update=5296343",
+   "s": "Al Jazeera",
+   "d": "2027-01-01",
+   "k": "2026–2027 Yemen offensives"
+  },
+  {
+   "c": "conflict",
+   "t": "At least 20 Palestinians are killed by Israeli attacks across Gaza, including two children and a paramedic.",
+   "u": "https://aje.news/xmjeo3?update=5297143",
+   "s": "Al Jazeera",
+   "d": "2027-01-01",
+   "k": "Israeli bombing of the Gaza Strip"
+  },
+  {
+   "c": "conflict",
+   "t": "The Israel Defense Forces says that they have killed five Hamas and Palestinian Islamic Jihad militants in strikes in the Gaza Strip, including a Hamas sniper who took part in the October 7 attacks. The strikes are reported to be the first of 2027.",
+   "u": "https://www.jpost.com/israel-news/defense-news/article-920058",
+   "s": "The Jerusalem Post",
+   "d": "2027-01-01",
+   "k": "Israeli bombing of the Gaza Strip"
+  },
+  {
+   "c": "conflict",
+   "t": "A truck explodes outside a military base in Pamplona, Colombia, killing two people and wounding ten more. Authorities blame the ELN for the attack.",
+   "u": "https://punchng.com/bomb-attack-kills-two-injures-six-in-colombia/",
+   "s": "The Punch",
+   "d": "2027-01-01",
+   "k": "Colombian conflict"
+  },
+  {
    "c": "ir",
    "t": "The exemption of Singaporean citizens from the Malaysia Digital Arrival Card ends, requiring them to fill out an online form before crossing the Malaysia–Singapore border.",
    "u": "https://www.straitstimes.com/asia/smooth-start-to-malaysia-digital-arrival-card-rollout-for-singaporeans-but-enforcement-unclear",
@@ -96,11 +128,12 @@
    "k": "Malaysia–Singapore relations"
   },
   {
-   "c": "law",
-   "t": "One person is killed and two others are injured in a stabbing attack in Slough, Berkshire, England. Two men are arrested in connection.",
-   "u": "https://www.independent.co.uk/news/uk/home-news/slough-thames-valley-cctv-press-association-dave-clark-b3110948.html",
-   "s": "The Independent",
-   "d": "2027-01-01"
+   "c": "economy",
+   "t": "An intermediate people's court in Guangzhou, China, declares Hengda Real Estate Group, Evergrande Group's principal property development subsidiary, bankrupt after determining that the company cannot repay its debts and lacks sufficient assets to cover its liabilities.",
+   "u": "https://www.afp.com/en/china-court-declares-main-evergrande-property-unit-bankrupt",
+   "s": "AFP",
+   "d": "2027-01-01",
+   "k": "Collapse of Evergrande Group"
   },
   {
    "c": "health",
@@ -117,6 +150,14 @@
    "s": "Reuters",
    "d": "2026-12-31",
    "k": "Red Sea crisis, Houthi–Saudi conflict"
+  },
+  {
+   "c": "conflict",
+   "t": "A number of people are killed or wounded by the Houthi shelling of a mosque in Taiz, Yemen.",
+   "u": "https://english.alarabiya.net/News/middle-east/2027/01/01/yemen-says-houthis-shelled-mosque-in-taiz-killing-and-wounding-dozens",
+   "s": "Al Arabiya",
+   "d": "2026-12-31",
+   "k": "2026 Yemen offensives, Siege of Taiz"
   },
   {
    "c": "conflict",
@@ -160,7 +201,7 @@
   },
   {
    "c": "law",
-   "t": "The Council for a Democratic Transition in Cuba reports that authorities transferred opposition activist Manuel Cuesta Morúa from detention to house arrest and impose a fine over alleged incitement following a United States airstrike in Havana.",
+   "t": "The Council for a Democratic Transition in Cuba reports that Cuban authorities transferred opposition activist Manuel Cuesta Morúa from detention to house arrest and impose a fine over alleged incitement following a United States airstrike in Havana.",
    "u": "https://www.france24.com/en/live-news/20261231-cuba-releases-dissident-detained-after-us-airstrike",
    "s": "AFP via France 24",
    "d": "2026-12-31",
