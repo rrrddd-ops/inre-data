@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:56:06Z",
+ "updated": "2027-01-02T11:47:02Z",
  "ru": {
   "items": [
    {
@@ -73,7 +73,7 @@
   "topics": [
    {
     "t": "Iran war",
-    "u": "https://en.wikipedia.org/wiki/2026_Iran_war"
+    "u": "https://en.wikipedia.org/wiki/Iran_war_(2026%E2%80%93present)"
    },
    {
     "t": "Russo-Ukrainian war",
@@ -91,25 +91,49 @@
    "c": "conflict",
    "t": "The United States and Israel resume aerial offensives against Iran, launching strikes on Mashhad, Tehran, Ilam, Qazvin, and Marivan.",
    "u": "https://www.timesofisrael.com/liveblog_entry/several-blasts-reportedly-heard-in-irans-mashhad-reason-for-explosions-unknown/",
-   "s": "Times of Israel",
+   "s": "The Times of Israel",
    "d": "2027-01-02",
-   "k": "2027 Israeli–United States strikes on Iran, 2026 United States-led conflict with"
+   "k": "2027 United States–Israeli strikes on Iran"
   },
   {
    "c": "conflict",
    "t": "The strike on Mashhad targeted a high-ranking official in a building reportedly housing Supreme Leader Mojtaba Khamenei.",
    "u": "https://www.timesofisrael.com/liveblog_entry/apparent-strike-in-irans-mashhad-targeted-high-ranking-official-saudi-outlet-reports/",
-   "s": "Times of Israel",
+   "s": "The Times of Israel",
    "d": "2027-01-02",
-   "k": "2027 Israeli–United States strikes on Iran, 2026 United States-led conflict with"
+   "k": "2027 United States–Israeli strikes on Iran"
   },
   {
    "c": "conflict",
-   "t": "Iraq's Popular Mobilization Forces report multiple deaths and injuries from strikes at four locations, including the headquarters in Baghdad's Green Zone.",
+   "t": "The Tasnim media agency reports that a strike kills former chief nuclear negotiator and assembly member Saeed Jalili along with his wife and son in Tehran.",
+   "u": "https://www.timesofisrael.com/liveblog_entry/top-hardliner-jalili-killed-with-family-in-strike-on-tehran-iranian-media-says/",
+   "s": "The Times of Israel",
+   "d": "2027-01-02",
+   "k": "2027 United States–Israeli strikes on Iran"
+  },
+  {
+   "c": "conflict",
+   "t": "An airstrike destroys Urmia Lake Bridge, the largest and longest bridge in Iran.",
+   "u": "https://gulfnews.com/world/mena/iran-state-tv-says-main-highway-cut-in-northwest-iran-after-bridges-destroyed-1.500802935",
+   "s": "Gulf News",
+   "d": "2027-01-02",
+   "k": "2027 United States–Israeli strikes on Iran"
+  },
+  {
+   "c": "conflict",
+   "t": "Iran says it will target any oil tanker that docks in the Persian Gulf or the Gulf of Oman after 5 p.m. local time Saturday.",
+   "u": "https://informat.ro/en/international/iran-threatens-gulf-oil-tankers-in-response-to-us-israeli-attacks-154471",
+   "s": "Informat",
+   "d": "2027-01-02",
+   "k": "2027 United States–Israeli strikes on Iran"
+  },
+  {
+   "c": "conflict",
+   "t": "Ten members of the Popular Mobilization Forces are killed and ten more injured during American strikes at four locations in Iraq, including the headquarters in Baghdad's Green Zone.",
    "u": "https://www.reuters.com/world/middle-east/people-have-been-killed-attacks-iraq-popular-mobilisation-forces-it-says-2027-01-02/",
    "s": "Reuters",
    "d": "2027-01-02",
-   "k": "2027 Israeli–United States strikes on Iran, 2026 United States-led conflict with"
+   "k": "United States-led conflict with pro-Iranian Iraqi militias"
   },
   {
    "c": "conflict",
@@ -117,15 +141,15 @@
    "u": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
    "s": "Al Jazeera",
    "d": "2027-01-01",
-   "k": "2027 Israeli–United States strikes on Iran"
+   "k": "2027 United States–Israeli strikes on Iran"
   },
   {
    "c": "conflict",
-   "t": "Israeli sources confirm that the country's air force struck Mashhad in an attempt to assassinate Iranian Supreme Leader Mojtaba Khamenei.",
+   "t": "Israeli sources confirm that the country's air force struck Mashhad in an attempt to assassinate Iranian supreme leader Mojtaba Khamenei.",
    "u": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
    "s": "Axios",
    "d": "2027-01-01",
-   "k": "2027 Israeli–United States strikes on Iran"
+   "k": "2027 United States–Israeli strikes on Iran"
   },
   {
    "c": "conflict",
@@ -133,13 +157,21 @@
    "u": "https://aje.news/xmjeo3?update=5297889",
    "s": "Al Jazeera",
    "d": "2027-01-01",
-   "k": "2027 Israeli–United States strikes on Iran"
+   "k": "2027 United States–Israeli strikes on Iran"
+  },
+  {
+   "c": "conflict",
+   "t": "The United States Central Command confirms it dropped a GBU-43/B MOAB on Iran to target military commanders, missile launch sites, and the nuclear program.",
+   "u": "https://www.airandspaceforces.com/us-israel-attack-iran-large-scale-airstrikes-renewing-conflict/",
+   "s": "Air & Space Forces Magazine",
+   "d": "2027-01-01",
+   "k": "2027 United States–Israeli strikes on Iran"
   },
   {
    "c": "conflict",
    "t": "Israel launches airstrikes and artillery attacks across the Gaza Strip in Palestine, killing at least 20 Palestinians, including two children and a paramedic.",
    "u": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5297143",
-   "s": "Al Jazeera English",
+   "s": "Al Jazeera",
    "d": "2027-01-01",
    "k": "Israeli bombing of the Gaza Strip"
   },
@@ -168,14 +200,6 @@
    "k": "2026–2027 Yemen offensives"
   },
   {
-   "c": "conflict",
-   "t": "At least six people are killed and at least 20 others are injured in clashes between law enforcement and Awami League supporters in Tungipara Upazila, Gopalganj District, Bangladesh, causing authorities to impose Section 144 restrictions across the district.",
-   "u": "https://www.newagebd.net/post/law-order/329653/6-killed-20-injured-in-clash-between-joint-forces-al-activists-in-gopalganj",
-   "s": "New Age",
-   "d": "2027-01-01",
-   "k": "2026–2027 Bangladesh political violence"
-  },
-  {
    "c": "ir",
    "t": "The exemption of Singaporean citizens from the Malaysia Digital Arrival Card ends, requiring them to fill out an online form before crossing the Malaysia–Singapore border.",
    "u": "https://www.straitstimes.com/asia/smooth-start-to-malaysia-digital-arrival-card-rollout-for-singaporeans-but-enforcement-unclear",
@@ -195,16 +219,9 @@
    "c": "health",
    "t": "The Tobacco and Vapes Act 2026 enters into force in the United Kingdom, banning the sale of cigarettes and tobacco products to anyone born in 2009 or later.",
    "u": "https://www.afp.com/en/law-creating-smoke-free-generation-enters-force-uk",
-   "s": "AFP via Radio New Zealand",
+   "s": "AFP",
    "d": "2027-01-01",
    "k": "Smoking in the United Kingdom"
-  },
-  {
-   "c": "disaster",
-   "t": "The FAA issues a ground stop at Fort Lauderdale-Hollywood International Airport after a Jetblue flight lands with its nose gear up and slides partially off the runway.",
-   "u": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
-   "s": "The New York Times",
-   "d": "2027-01-01"
   }
  ],
  "license": "CC BY-SA 4.0 (Wikipedia), abridged"
